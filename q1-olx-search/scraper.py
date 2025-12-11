@@ -6,6 +6,8 @@ import pandas as pd
 from tabulate import tabulate
 import time
 
+#we use selenium because to scrape the data from olx website
+
 def scrape_olx():
     url = "https://olx.in/items/q-car-cover?isSearchCall=true"
 
